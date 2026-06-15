@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights / caches
+*.pt
+*.pth
+*.onnx
+*.bin
+.cache/
+torch_cache/
+
+# Docker
+*.log
+
+# Misc
+.env
+*.bak
